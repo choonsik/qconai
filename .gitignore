@@ -1,0 +1,11 @@
+# Generated files
+Web/report_standalone.html
+Web/report_standalone.zip
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
